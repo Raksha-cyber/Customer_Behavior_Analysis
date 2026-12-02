@@ -83,7 +83,7 @@ The interactive Tableau dashboard presents:
    CREATE DATABASE IF NOT EXISTS customer_behaviour;
    ```
 
-4. Open `Untitled.ipynb` in Jupyter Notebook and keep `customer_data.csv` in the same folder.
+4. Open `Customer_shopping_behavior_analysis.ipynb` in Jupyter Notebook and keep `customer_data.csv` in the same folder.
 5. Configure the MySQL connection with your local database credentials and run the notebook cells. The notebook loads the cleaned data into the `customer` table. Note that rerunning the database export replaces this table.
 6. Run the business analysis queries in MySQL Workbench using the project report as a guide.
 7. Explore the dashboard using the Tableau Public link above, or open the Tableau workbook locally if included in the repository.
